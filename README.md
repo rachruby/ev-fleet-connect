@@ -1,6 +1,6 @@
 # EV Fleet Connect
 
-A real-time EV charging station management API built with Go, Redis, and PostgreSQL — simulating the backend architecture of a fleet connectivity platform (similar to Tesla's FleetNet).
+A real-time EV charging station management API built with Go, Redis, and PostgreSQL — simulating the backend architecture of a fleet connectivity platform
 
 ## Architecture
 
