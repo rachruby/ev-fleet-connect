@@ -78,6 +78,7 @@ func GetPendingCommands(ctx context.Context, rdb *redis.Client, stationID string
 	for _, item := range items {
 		var cmd models.Command
 		if err := json.Unmarshal([]byte(item), &cmd); err != nil {
+			log.Printf("Failed to unmarshal command %s: %v", item, err)
 			continue
 		}
 		commands = append(commands, &cmd)
