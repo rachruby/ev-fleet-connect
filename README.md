@@ -17,6 +17,9 @@ A real-time EV charging station management API built with Go, Redis, and Postgre
                    │  Stations   │  │  Command Queue │  │            │
                    └─────────────┘  └───────────────┘  └────────────┘
 ```
+The telemetry pub/sub listener runs as a background goroutine 
+on server start (cmd/server/main.go) — subscribing to all 
+station:telemetry:* channels via Redis PSubscribe.
 
 ## Key Features
 
